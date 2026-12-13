@@ -17,6 +17,10 @@ Proyek perancangan basis data relasional dan sistem informasi berbasis web untuk
 ## Preview Entity Relationship Diagram (ERD)
 ![ERD GreenSA Inn](ERD_GreenSA_Inn.jpg)
 
+## Tech Stack
+- **Database & Modeling:** MySQL, SAP PowerDesigner (`.cdm` / `.pdm`)
+- **Backend & Frontend:** PHP (Laravel), JavaScript, Vite
+
 ## Cara Menjalankan Database
 1. Buka **phpMyAdmin** atau klien MySQL pilihan Anda.
 2. Buat database baru bernama `greensa` (atau sesuai konfigurasi koneksi).
